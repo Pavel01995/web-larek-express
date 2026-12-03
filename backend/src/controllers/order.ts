@@ -9,7 +9,7 @@ export enum PaymentType {
 }
 
 export interface IOrder {
-  payment: PaymentType;
+    payment: PaymentType;
   email: string;
   phone: string;
   address: string;
