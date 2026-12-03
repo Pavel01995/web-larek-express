@@ -25,7 +25,7 @@ export const createOrder = async (req: Request, res: Response, next: NextFunctio
 
     if (products.length !== items.length) {
       next(new BadRequestError('Некоторые товары не найдены'));
-      return;
+      return;  
     }
 
     let calculatedTotal = 0;
