@@ -1,4 +1,4 @@
-import { Request, Response, NextFunction } from 'express'; 
+import { Request, Response, NextFunction } from 'express';
 import product from '../models/product';
 import BadRequestError from '../errors/BadRequestError';
 import ConflictError from '../errors/ConflictError';

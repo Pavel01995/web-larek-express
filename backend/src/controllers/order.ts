@@ -9,7 +9,7 @@ export enum PaymentType {
 }
 
 export interface IOrder {
-    payment: PaymentType;
+  payment: PaymentType;
   email: string;
   phone: string;
   address: string;
@@ -17,7 +17,11 @@ export interface IOrder {
   items: string[];
 }
 
-export const createOrder = async (req: Request, res: Response, next: NextFunction) => {
+export const createOrder = async (
+  req: Request,
+  res: Response,
+  next: NextFunction,
+) => {
   try {
     const { total, items } = req.body;
 
@@ -25,7 +29,7 @@ export const createOrder = async (req: Request, res: Response, next: NextFunctio
 
     if (products.length !== items.length) {
       next(new BadRequestError('Некоторые товары не найдены'));
-      return;  
+      return;
     }
 
     let calculatedTotal = 0;
